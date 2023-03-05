@@ -13,3 +13,5 @@ Welcome to the Tech-Writing-Portfolio wiki!
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
+
+![Cape Town ](https://github.com/Akholiwe1996/Tech-Writing-Portfolio/blob/main/cropped-cropped-black-and-white-coffee-shop-logo.png)
