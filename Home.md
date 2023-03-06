@@ -21,3 +21,10 @@ Welcome to the Tech-Writing-Portfolio wiki!
 
 
 ![Cape Town ](https://github.com/Akholiwe1996/Tech-Writing-Portfolio/blob/main/cropped-cropped-black-and-white-coffee-shop-logo.png)
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=Dc3LhDgs_M8"> 
+		<img src="https://img.youtube.com/vi/Dc3LhDgs_M8/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
